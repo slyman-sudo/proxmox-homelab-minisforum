@@ -1,0 +1,18 @@
+# Virtualization Plan
+
+Planned virtual machines:
+
+Linux VM
+Used for LPI Linux Essentials practice
+
+pfSense Firewall VM
+Used for network security testing
+
+Windows Server VM
+Used for Active Directory lab
+
+Future networking plans:
+
+VLAN segmentation
+Multiple network bridges
+Isolated test networks

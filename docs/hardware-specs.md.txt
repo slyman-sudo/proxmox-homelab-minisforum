@@ -1,0 +1,16 @@
+# Hardware Specifications
+
+Host Machine:
+Minisforum NAB6 Lite
+
+CPU:
+Intel Core i5-12600H
+
+Storage:
+NVMe SSD
+
+Network:
+Gigabit Ethernet
+
+Purpose:
+Dedicated virtualization host for lab environments
