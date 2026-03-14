@@ -37,3 +37,15 @@ This lab will be used to practice:
 - Create a pfSense firewall VM
 - Build a Windows Server Active Directory environment
 - Implement VLAN segmentation
+## Lab Network Architecture
+
+```
+Internet
+   │
+Router
+   │
+Proxmox Host (Minisforum)
+   ├── Linux VM
+   ├── pfSense Firewall VM
+   └── Windows Server VM
+```
